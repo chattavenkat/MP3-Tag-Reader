@@ -1,0 +1,21 @@
+#ifndef MP3_H
+#define MP3_H
+
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdint.h>
+
+#define TAG_SIZE 10
+
+typedef struct
+{
+    char title[100];
+    char artist[100];
+    char album[100];
+    char year[10];
+    char genre[50];
+    char comment[100];
+}MP3Info;
+
+#endif
