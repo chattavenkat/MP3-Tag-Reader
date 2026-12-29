@@ -77,7 +77,3 @@ gcc main.c view.c edit.c -o mp3_reader
 
 **Chatta Venkata Narasimha**
 
-GitHub: [chattavenkat](https://github.com/chattavenkat)
-
-Project Repository: [MP3 Tag Reader](https://github.com/chattavenkat/MP3-Tag-Reader)
-
